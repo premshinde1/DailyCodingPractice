@@ -3,10 +3,7 @@ using System.Collections.Generic;
 using System.Runtime.Intrinsics.Arm;
 using System.Text;
 
-
-
-                //1 to 100
-namespace DailyCodingPractice.ForLoop
+namespace DailyCodingPractice.Looping.ForLoop
 {
     internal class Factorial
     {
