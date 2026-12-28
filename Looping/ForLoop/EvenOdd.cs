@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace DailyCodingPractice.Logicals
+namespace DailyCodingPractice.Looping.ForLoop
 {
     internal class EvenOdd
     {
