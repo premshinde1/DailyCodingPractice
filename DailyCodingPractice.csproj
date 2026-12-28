@@ -5,7 +5,10 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>DailyCodingPractice.dowhile.Table</StartupObject>
+
+    
+    <StartupObject>DailyCodingPractice.Looping.dowhile.ReverseString</StartupObject>
+
   </PropertyGroup>
 
   <ItemGroup>

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Numerics;
 using System.Text;
 
-namespace DailyCodingPractice.ForLoop
+namespace DailyCodingPractice.Looping.ForLoop
 {
     internal class NewFact
     {
